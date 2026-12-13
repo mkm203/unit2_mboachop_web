@@ -30,8 +30,3 @@ npm run build      # type-check, then production build in dist/
 | `steps/` | `manifest.json` (which step adds which file; `00` is what Unit 1 left) and `00/`, the Unit 1 versions of the four files Unit 2 changes |
 | `exercises/exNN/` | lecturer copy: the solution of each "Try it" exercise and its acceptance test, as files to copy over the project |
 | `pitfalls/` | the wrong versions quoted in the pitfall boxes and the debugging corner |
-
-Copied from Unit 1 (final state): everything except its `steps/`, `exercises/`
-and `pitfalls/`; its checkpoints moved from `src/checkpoints/` to
-`src/checkpoints/unit1/`. Changed: `package.json` and the lock file (zod, the
-`seed` script, version 0.2.0), `src/lib/money.ts` (`isFcfa`, `RangeError`).
